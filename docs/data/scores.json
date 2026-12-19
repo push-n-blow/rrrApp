@@ -3028,5 +3028,50 @@
       "upset": 31.5,
       "overall": 53.2
     }
+  },
+  "604083": {
+    "match_id": "604083",
+    "date": "2026-12-19T14:00Z",
+    "competition": "URC",
+    "home_team": "Stormers",
+    "away_team": "Lions",
+    "scores": {
+      "margin": 0.0,
+      "momentum": 75.0,
+      "clutch": 0.0,
+      "scoring_output": 91.7,
+      "upset": 34.0,
+      "overall": 38.4
+    }
+  },
+  "604084": {
+    "match_id": "604084",
+    "date": "2026-12-19T15:00Z",
+    "competition": "URC",
+    "home_team": "Cardiff Blues",
+    "away_team": "Dragons",
+    "scores": {
+      "margin": 82.6,
+      "momentum": 100.0,
+      "clutch": 33.0,
+      "scoring_output": 92.7,
+      "upset": 18.2,
+      "overall": 66.0
+    }
+  },
+  "604086": {
+    "match_id": "604086",
+    "date": "2026-12-19T17:30Z",
+    "competition": "URC",
+    "home_team": "Leinster",
+    "away_team": "Glasgow Warriors",
+    "scores": {
+      "margin": 21.7,
+      "momentum": 0.0,
+      "clutch": 8.7,
+      "scoring_output": 100.0,
+      "upset": 27.1,
+      "overall": 30.6
+    }
   }
 }
