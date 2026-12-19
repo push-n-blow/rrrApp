@@ -3036,12 +3036,12 @@
     "home_team": "Stormers",
     "away_team": "Lions",
     "scores": {
-      "margin": 0.0,
+      "margin": 100.0,
       "momentum": 75.0,
-      "clutch": 0.0,
+      "clutch": 40.0,
       "scoring_output": 91.7,
       "upset": 34.0,
-      "overall": 38.4
+      "overall": 68.4
     }
   },
   "604084": {
@@ -3072,6 +3072,36 @@
       "scoring_output": 100.0,
       "upset": 27.1,
       "overall": 30.6
+    }
+  },
+  "604085": {
+    "match_id": "604085",
+    "date": "2026-12-19T16:30Z",
+    "competition": "URC",
+    "home_team": "Sharks",
+    "away_team": "Bulls",
+    "scores": {
+      "margin": 91.3,
+      "momentum": 0.0,
+      "clutch": 36.5,
+      "scoring_output": 75.7,
+      "upset": 45.6,
+      "overall": 49.4
+    }
+  },
+  "604087": {
+    "match_id": "604087",
+    "date": "2026-12-19T19:45Z",
+    "competition": "URC",
+    "home_team": "Connacht",
+    "away_team": "Edinburgh",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 85.0,
+      "scoring_output": 100.0,
+      "upset": 24.3,
+      "overall": 84.9
     }
   }
 }
