@@ -2995,8 +2995,8 @@
       "momentum": 75.0,
       "clutch": 0.0,
       "scoring_output": 100.0,
-      "upset": 31.5,
-      "overall": 39.7
+      "upset": 36.6,
+      "overall": 40.5
     }
   },
   "604081": {
@@ -3010,8 +3010,23 @@
       "momentum": 0.0,
       "clutch": 34.8,
       "scoring_output": 70.0,
-      "upset": 19.7,
+      "upset": 19.5,
       "overall": 43.0
+    }
+  },
+  "604082": {
+    "match_id": "604082",
+    "date": "2026-12-19T13:30Z",
+    "competition": "URC",
+    "home_team": "Zebre",
+    "away_team": "Benetton Treviso",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 0.0,
+      "clutch": 40.0,
+      "scoring_output": 92.1,
+      "upset": 31.5,
+      "overall": 53.2
     }
   }
 }
