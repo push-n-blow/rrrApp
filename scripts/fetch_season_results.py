@@ -7,10 +7,19 @@ scores, date) for one or more URC seasons, to seed the Elo rating system
 Output: scripts/sample_data/season_results_<season>.json - a compact
 list of {date, home_id, away_id, home_score, away_score}. This is raw
 result data (spoilers), so it's gitignored, same as the single-match
-samples from test_incrowd_fetch.py.
+samples from test_incrowd_fetch.py / test_espn_fetch.py.
+
+Provider note (2026-12): switched from feed_client (InCrowd Sports) to
+espn_client (ESPN) after InCrowd started requiring an X-APP-ID header we
+don't have - see espn_client.py's docstring and spec/overview.md. ESPN
+uses its own team IDs, different from InCrowd's, so any
+season_results_*.json / results_ledger.json files fetched before this
+switch must be deleted and rebuilt from scratch via this script - don't
+mix the two, or the Elo system will treat the same real team as two
+different teams.
 
 Usage:
-    python scripts/fetch_season_results.py 202301 202401 202501
+    python scripts/fetch_season_results.py 202301 202401 202501 202601
     (space-separated list of seasons in YYYY01 format; processes oldest
     first, which is the order the Elo system needs to replay them in)
 """
@@ -20,7 +29,7 @@ import os
 import sys
 import time
 
-from feed_client import fetch_match_list, fetch_match_detail, is_completed
+from espn_client import fetch_match_list, fetch_match_detail, is_completed
 
 POLITE_DELAY = 0.75  # seconds between detail requests, if we need them
 
@@ -78,7 +87,7 @@ def fetch_season(season: str):
 def main():
     if len(sys.argv) < 2:
         print("Usage: python scripts/fetch_season_results.py <season1> [season2] ...")
-        print("       e.g. python scripts/fetch_season_results.py 202301 202401 202501")
+        print("       e.g. python scripts/fetch_season_results.py 202301 202401 202501 202601")
         sys.exit(1)
 
     os.makedirs(SAMPLE_DIR, exist_ok=True)

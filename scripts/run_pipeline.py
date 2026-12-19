@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Step 4: the combined pipeline. This is the script the eventual GitHub
-Actions workflow (Step 6) will run on a schedule. Each run:
+Step 4: the combined pipeline. This is the script the GitHub Actions
+workflow (Step 6) runs on a schedule. Each run:
 
-  1. Fetches the current season's match list from the InCrowd feed.
+  1. Fetches the current season's match list from the ESPN feed.
   2. Adds any newly-completed matches to the local results ledger
      (scripts/sample_data/results_ledger.json) - this is what keeps the
      Elo ratings current as the season progresses.
@@ -18,15 +18,30 @@ Actions workflow (Step 6) will run on a schedule. Each run:
      served via GitHub Pages from the /docs folder - anything the
      deployed site needs to fetch at runtime has to live inside it.
 
+Provider note (2026-12): switched from feed_client (InCrowd Sports) to
+espn_client (ESPN) after InCrowd started requiring an X-APP-ID header we
+don't have - see espn_client.py's docstring and spec/overview.md. The
+two modules expose the same interface, so this file only needed its
+import line changed.
+
 Everything this script reads or writes under scripts/sample_data/ is
 raw match data (real scores, events) and stays out of git via
 .gitignore. Only docs/data/scores.json (and the rest of docs/) is meant
 to be committed.
 
 Usage:
-    python scripts/run_pipeline.py             # current season (normal scheduled use)
-    python scripts/run_pipeline.py 202501      # override season - e.g. backfill a
-                                                # completed past season into data/scores.json
+    python scripts/run_pipeline.py                     # current season (normal scheduled use)
+    python scripts/run_pipeline.py 202501              # override season - e.g. backfill a
+                                                        # completed past season into data/scores.json
+    python scripts/run_pipeline.py --rescore-all        # ignore the recheck window AND the
+                                                        # already-published check - recompute
+                                                        # every completed match in the season,
+                                                        # even ones long since published. For
+                                                        # when the SCORING logic itself changed
+                                                        # (e.g. the 2026-12 ESPN event-gap
+                                                        # reconciliation fix) and old entries
+                                                        # need to be redone with it applied.
+    python scripts/run_pipeline.py 202501 --rescore-all # both together
 """
 
 import json
@@ -34,7 +49,7 @@ import os
 import sys
 from datetime import datetime, timezone
 
-from feed_client import current_season, fetch_match_list, fetch_match_detail, is_completed
+from espn_client import current_season, fetch_match_list, fetch_match_detail, is_completed
 from init_ledger import load_ledger, save_ledger, ledger_key, ensure_ledger_bootstrapped
 from build_elo_ratings import build_ratings_before, upset_score_for_match
 from scoring_engine import compute_entertainment_score
@@ -89,7 +104,14 @@ def run():
         print(f"Ledger bootstrap: merged {added} entries from season_results_*.json "
               f"(ledger now has {ledger_total} total).")
 
-    season = sys.argv[1] if len(sys.argv) > 1 else current_season()
+    args = sys.argv[1:]
+    rescore_all = "--rescore-all" in args
+    season_args = [a for a in args if a != "--rescore-all"]
+    season = season_args[0] if season_args else current_season()
+    if rescore_all:
+        print("--rescore-all: ignoring the recheck window and already-published check - "
+              "every completed match this season will be recomputed.\n")
+
     print(f"Fetching match list for season {season}...")
     matches = fetch_match_list(season)
     completed = [m for m in matches if is_completed(m)]
@@ -124,11 +146,16 @@ def run():
         # scored into data/scores.json yet.
         not_yet_published = match_id not in public_output
         in_recheck_window = days_since(m["date"], now) <= RECHECK_WINDOW_DAYS
-        needs_score_check = not_yet_published or in_recheck_window
+        needs_score_check = not_yet_published or in_recheck_window or rescore_all
         if not needs_score_check:
             continue
 
-        reason = "new" if not_yet_published else "recheck window"
+        if not_yet_published:
+            reason = "new"
+        elif in_recheck_window:
+            reason = "recheck window"
+        else:
+            reason = "--rescore-all"
         print(f"Scoring match {match_id} ({m['homeTeam']['name']} vs {m['awayTeam']['name']}, "
               f"{m['date']}) - {reason}...")
 

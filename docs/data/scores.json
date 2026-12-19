@@ -2264,42 +2264,12 @@
       "overall": 25.0
     }
   },
-  "292585": {
-    "match_id": "292585",
-    "date": "2026-09-25T18:45:00.000Z",
+  "604032": {
+    "match_id": "604032",
+    "date": "2026-09-25T18:45Z",
     "competition": "URC",
-    "home_team": "Connacht Rugby",
-    "away_team": "DHL Stormers",
-    "scores": {
-      "margin": 69.6,
-      "momentum": 90.0,
-      "clutch": 27.8,
-      "scoring_output": 86.4,
-      "upset": 53.4,
-      "overall": 64.2
-    }
-  },
-  "292586": {
-    "match_id": "292586",
-    "date": "2026-09-25T18:45:00.000Z",
-    "competition": "URC",
-    "home_team": "Ulster Rugby",
-    "away_team": "Edinburgh Rugby",
-    "scores": {
-      "margin": 100.0,
-      "momentum": 0.0,
-      "clutch": 40.0,
-      "scoring_output": 85.7,
-      "upset": 66.3,
-      "overall": 57.1
-    }
-  },
-  "292584": {
-    "match_id": "292584",
-    "date": "2026-09-25T18:45:00.000Z",
-    "competition": "URC",
-    "home_team": "Benetton Rugby",
-    "away_team": "Dragons RFC",
+    "home_team": "Benetton Treviso",
+    "away_team": "Dragons",
     "scores": {
       "margin": 100.0,
       "momentum": 50.0,
@@ -2309,79 +2279,739 @@
       "overall": 71.2
     }
   },
-  "292587": {
-    "match_id": "292587",
-    "date": "2026-09-26T11:30:00.000Z",
+  "604033": {
+    "match_id": "604033",
+    "date": "2026-09-25T18:45Z",
     "competition": "URC",
-    "home_team": "10bet Lions",
-    "away_team": "Leinster Rugby",
+    "home_team": "Connacht",
+    "away_team": "Stormers",
+    "scores": {
+      "margin": 69.6,
+      "momentum": 90.0,
+      "clutch": 27.8,
+      "scoring_output": 86.4,
+      "upset": 53.4,
+      "overall": 64.2
+    }
+  },
+  "604034": {
+    "match_id": "604034",
+    "date": "2026-09-25T18:45Z",
+    "competition": "URC",
+    "home_team": "Ulster",
+    "away_team": "Edinburgh",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 0.0,
+      "clutch": 40.0,
+      "scoring_output": 85.7,
+      "upset": 66.3,
+      "overall": 57.1
+    }
+  },
+  "604035": {
+    "match_id": "604035",
+    "date": "2026-09-26T11:30Z",
+    "competition": "URC",
+    "home_team": "Lions",
+    "away_team": "Leinster",
     "scores": {
       "margin": 100.0,
       "momentum": 100.0,
       "clutch": 40.0,
       "scoring_output": 88.7,
-      "upset": 66.1,
-      "overall": 77.7
+      "upset": 60.0,
+      "overall": 76.7
     }
   },
-  "292588": {
-    "match_id": "292588",
-    "date": "2026-09-26T14:00:00.000Z",
+  "604036": {
+    "match_id": "604036",
+    "date": "2026-09-26T14:00Z",
     "competition": "URC",
-    "home_team": "Hollywoodbets Sharks",
+    "home_team": "Sharks",
     "away_team": "Ospreys",
     "scores": {
       "margin": 56.5,
       "momentum": 0.0,
       "clutch": 22.6,
       "scoring_output": 90.8,
-      "upset": 29.0,
-      "overall": 39.5
+      "upset": 31.7,
+      "overall": 39.9
     }
   },
-  "292589": {
-    "match_id": "292589",
-    "date": "2026-09-26T16:30:00.000Z",
+  "604037": {
+    "match_id": "604037",
+    "date": "2026-09-26T16:30Z",
     "competition": "URC",
-    "home_team": "Munster Rugby",
+    "home_team": "Munster",
     "away_team": "Glasgow Warriors",
     "scores": {
       "margin": 100.0,
       "momentum": 50.0,
-      "clutch": 40.0,
+      "clutch": 70.0,
       "scoring_output": 87.0,
-      "upset": 47.2,
-      "overall": 64.5
+      "upset": 50.2,
+      "overall": 72.4
     }
   },
-  "292590": {
-    "match_id": "292590",
-    "date": "2026-09-26T16:30:00.000Z",
+  "604038": {
+    "match_id": "604038",
+    "date": "2026-09-26T16:30Z",
     "competition": "URC",
-    "home_team": "Zebre Parma",
-    "away_team": "Vodacom Bulls",
+    "home_team": "Zebre",
+    "away_team": "Bulls",
     "scores": {
       "margin": 0.0,
-      "momentum": 90.0,
+      "momentum": 50.0,
       "clutch": 0.0,
-      "scoring_output": 89.7,
-      "upset": 10.8,
-      "overall": 37.6
+      "scoring_output": 90.0,
+      "upset": 18.4,
+      "overall": 30.8
     }
   },
-  "292591": {
-    "match_id": "292591",
-    "date": "2026-09-26T18:45:00.000Z",
+  "604039": {
+    "match_id": "604039",
+    "date": "2026-09-26T18:45Z",
     "competition": "URC",
     "home_team": "Scarlets",
-    "away_team": "Cardiff Rugby",
+    "away_team": "Cardiff Blues",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 70.0,
+      "scoring_output": 91.7,
+      "upset": 47.0,
+      "overall": 82.9
+    }
+  },
+  "604040": {
+    "match_id": "604040",
+    "date": "2026-10-02T18:45Z",
+    "competition": "URC",
+    "home_team": "Cardiff Blues",
+    "away_team": "Zebre",
+    "scores": {
+      "margin": 73.9,
+      "momentum": 50.0,
+      "clutch": 29.6,
+      "scoring_output": 95.5,
+      "upset": 15.4,
+      "overall": 53.6
+    }
+  },
+  "604041": {
+    "match_id": "604041",
+    "date": "2026-10-02T18:45Z",
+    "competition": "URC",
+    "home_team": "Edinburgh",
+    "away_team": "Stormers",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 85.0,
+      "scoring_output": 70.0,
+      "upset": 60.1,
+      "overall": 84.3
+    }
+  },
+  "604042": {
+    "match_id": "604042",
+    "date": "2026-10-02T18:45Z",
+    "competition": "URC",
+    "home_team": "Benetton Treviso",
+    "away_team": "Connacht",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 70.0,
+      "scoring_output": 100.0,
+      "upset": 46.4,
+      "overall": 84.5
+    }
+  },
+  "604043": {
+    "match_id": "604043",
+    "date": "2026-10-03T11:45Z",
+    "competition": "URC",
+    "home_team": "Lions",
+    "away_team": "Ospreys",
+    "scores": {
+      "margin": 60.9,
+      "momentum": 75.0,
+      "clutch": 24.3,
+      "scoring_output": 94.4,
+      "upset": 27.7,
+      "overall": 56.3
+    }
+  },
+  "604044": {
+    "match_id": "604044",
+    "date": "2026-10-03T14:00Z",
+    "competition": "URC",
+    "home_team": "Dragons",
+    "away_team": "Scarlets",
+    "scores": {
+      "margin": 78.3,
+      "momentum": 100.0,
+      "clutch": 31.3,
+      "scoring_output": 100.0,
+      "upset": 46.3,
+      "overall": 70.4
+    }
+  },
+  "604045": {
+    "match_id": "604045",
+    "date": "2026-10-03T16:30Z",
+    "competition": "URC",
+    "home_team": "Sharks",
+    "away_team": "Leinster",
     "scores": {
       "margin": 100.0,
       "momentum": 100.0,
       "clutch": 40.0,
-      "scoring_output": 91.7,
-      "upset": 43.0,
-      "overall": 74.8
+      "scoring_output": 93.5,
+      "upset": 57.5,
+      "overall": 77.3
+    }
+  },
+  "604047": {
+    "match_id": "604047",
+    "date": "2026-10-03T16:30Z",
+    "competition": "URC",
+    "home_team": "Glasgow Warriors",
+    "away_team": "Ulster",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 70.0,
+      "scoring_output": 100.0,
+      "upset": 22.3,
+      "overall": 80.8
+    }
+  },
+  "604046": {
+    "match_id": "604046",
+    "date": "2026-10-03T18:45Z",
+    "competition": "URC",
+    "home_team": "Munster",
+    "away_team": "Bulls",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 40.0,
+      "scoring_output": 93.8,
+      "upset": 55.5,
+      "overall": 77.1
+    }
+  },
+  "604048": {
+    "match_id": "604048",
+    "date": "2026-10-09T18:45Z",
+    "competition": "URC",
+    "home_team": "Glasgow Warriors",
+    "away_team": "Connacht",
+    "scores": {
+      "margin": 56.5,
+      "momentum": 50.0,
+      "clutch": 22.6,
+      "scoring_output": 94.5,
+      "upset": 30.2,
+      "overall": 50.4
+    }
+  },
+  "604049": {
+    "match_id": "604049",
+    "date": "2026-10-09T18:45Z",
+    "competition": "URC",
+    "home_team": "Dragons",
+    "away_team": "Ospreys",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 75.0,
+      "clutch": 40.0,
+      "scoring_output": 95.7,
+      "upset": 49.3,
+      "overall": 71.5
+    }
+  },
+  "604050": {
+    "match_id": "604050",
+    "date": "2026-10-10T11:30Z",
+    "competition": "URC",
+    "home_team": "Bulls",
+    "away_team": "Lions",
+    "scores": {
+      "margin": 0.0,
+      "momentum": 90.0,
+      "clutch": 0.0,
+      "scoring_output": 95.8,
+      "upset": 36.0,
+      "overall": 42.6
+    }
+  },
+  "604051": {
+    "match_id": "604051",
+    "date": "2026-10-10T14:00Z",
+    "competition": "URC",
+    "home_team": "Stormers",
+    "away_team": "Sharks",
+    "scores": {
+      "margin": 56.5,
+      "momentum": 75.0,
+      "clutch": 22.6,
+      "scoring_output": 90.2,
+      "upset": 38.7,
+      "overall": 55.8
+    }
+  },
+  "604052": {
+    "match_id": "604052",
+    "date": "2026-10-10T14:00Z",
+    "competition": "URC",
+    "home_team": "Zebre",
+    "away_team": "Edinburgh",
+    "scores": {
+      "margin": 56.5,
+      "momentum": 75.0,
+      "clutch": 22.6,
+      "scoring_output": 92.7,
+      "upset": 27.9,
+      "overall": 54.7
+    }
+  },
+  "604053": {
+    "match_id": "604053",
+    "date": "2026-10-10T16:30Z",
+    "competition": "URC",
+    "home_team": "Scarlets",
+    "away_team": "Benetton Treviso",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 85.0,
+      "scoring_output": 94.3,
+      "upset": 49.1,
+      "overall": 87.5
+    }
+  },
+  "604054": {
+    "match_id": "604054",
+    "date": "2026-10-10T16:30Z",
+    "competition": "URC",
+    "home_team": "Ulster",
+    "away_team": "Munster",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 90.0,
+      "clutch": 70.0,
+      "scoring_output": 100.0,
+      "upset": 49.6,
+      "overall": 82.9
+    }
+  },
+  "604055": {
+    "match_id": "604055",
+    "date": "2026-10-10T18:45Z",
+    "competition": "URC",
+    "home_team": "Leinster",
+    "away_team": "Cardiff Blues",
+    "scores": {
+      "margin": 26.1,
+      "momentum": 0.0,
+      "clutch": 10.4,
+      "scoring_output": 100.0,
+      "upset": 23.8,
+      "overall": 31.4
+    }
+  },
+  "604056": {
+    "match_id": "604056",
+    "date": "2026-10-23T18:45Z",
+    "competition": "URC",
+    "home_team": "Cardiff Blues",
+    "away_team": "Sharks",
+    "scores": {
+      "margin": 65.2,
+      "momentum": 100.0,
+      "clutch": 26.1,
+      "scoring_output": 100.0,
+      "upset": 51.0,
+      "overall": 67.2
+    }
+  },
+  "604057": {
+    "match_id": "604057",
+    "date": "2026-10-23T18:45Z",
+    "competition": "URC",
+    "home_team": "Connacht",
+    "away_team": "Zebre",
+    "scores": {
+      "margin": 39.1,
+      "momentum": 75.0,
+      "clutch": 15.7,
+      "scoring_output": 100.0,
+      "upset": 13.0,
+      "overall": 48.7
+    }
+  },
+  "604058": {
+    "match_id": "604058",
+    "date": "2026-10-23T18:45Z",
+    "competition": "URC",
+    "home_team": "Edinburgh",
+    "away_team": "Lions",
+    "scores": {
+      "margin": 39.1,
+      "momentum": 0.0,
+      "clutch": 15.7,
+      "scoring_output": 92.7,
+      "upset": 45.0,
+      "overall": 37.0
+    }
+  },
+  "604059": {
+    "match_id": "604059",
+    "date": "2026-10-24T11:45Z",
+    "competition": "URC",
+    "home_team": "Bulls",
+    "away_team": "Ulster",
+    "scores": {
+      "margin": 95.7,
+      "momentum": 0.0,
+      "clutch": 38.3,
+      "scoring_output": 90.0,
+      "upset": 21.9,
+      "overall": 50.0
+    }
+  },
+  "604060": {
+    "match_id": "604060",
+    "date": "2026-10-24T14:00Z",
+    "competition": "URC",
+    "home_team": "Stormers",
+    "away_team": "Scarlets",
+    "scores": {
+      "margin": 78.3,
+      "momentum": 75.0,
+      "clutch": 61.3,
+      "scoring_output": 100.0,
+      "upset": 14.2,
+      "overall": 68.1
+    }
+  },
+  "604061": {
+    "match_id": "604061",
+    "date": "2026-10-24T14:00Z",
+    "competition": "URC",
+    "home_team": "Benetton Treviso",
+    "away_team": "Glasgow Warriors",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 90.0,
+      "clutch": 85.0,
+      "scoring_output": 86.4,
+      "upset": 29.2,
+      "overall": 80.9
+    }
+  },
+  "604062": {
+    "match_id": "604062",
+    "date": "2026-10-24T17:00Z",
+    "competition": "URC",
+    "home_team": "Leinster",
+    "away_team": "Munster",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 50.0,
+      "clutch": 40.0,
+      "scoring_output": 85.7,
+      "upset": 24.8,
+      "overall": 60.9
+    }
+  },
+  "604063": {
+    "match_id": "604063",
+    "date": "2026-10-24T18:00Z",
+    "competition": "URC",
+    "home_team": "Ospreys",
+    "away_team": "Dragons",
+    "scores": {
+      "margin": 56.5,
+      "momentum": 0.0,
+      "clutch": 22.6,
+      "scoring_output": 100.0,
+      "upset": 26.6,
+      "overall": 41.0
+    }
+  },
+  "604064": {
+    "match_id": "604064",
+    "date": "2026-10-30T19:45Z",
+    "competition": "URC",
+    "home_team": "Connacht",
+    "away_team": "Leinster",
+    "scores": {
+      "margin": 0.0,
+      "momentum": 0.0,
+      "clutch": 0.0,
+      "scoring_output": 94.5,
+      "upset": 38.4,
+      "overall": 24.7
+    }
+  },
+  "604065": {
+    "match_id": "604065",
+    "date": "2026-10-30T19:45Z",
+    "competition": "URC",
+    "home_team": "Glasgow Warriors",
+    "away_team": "Lions",
+    "scores": {
+      "margin": 91.3,
+      "momentum": 75.0,
+      "clutch": 66.5,
+      "scoring_output": 87.8,
+      "upset": 25.1,
+      "overall": 71.2
+    }
+  },
+  "604066": {
+    "match_id": "604066",
+    "date": "2026-10-31T12:45Z",
+    "competition": "URC",
+    "home_team": "Stormers",
+    "away_team": "Ulster",
+    "scores": {
+      "margin": 17.4,
+      "momentum": 75.0,
+      "clutch": 7.0,
+      "scoring_output": 100.0,
+      "upset": 21.9,
+      "overall": 43.5
+    }
+  },
+  "604067": {
+    "match_id": "604067",
+    "date": "2026-10-31T15:00Z",
+    "competition": "URC",
+    "home_team": "Bulls",
+    "away_team": "Scarlets",
+    "scores": {
+      "margin": 8.7,
+      "momentum": 75.0,
+      "clutch": 3.5,
+      "scoring_output": 100.0,
+      "upset": 12.2,
+      "overall": 39.4
+    }
+  },
+  "604068": {
+    "match_id": "604068",
+    "date": "2026-10-31T15:00Z",
+    "competition": "URC",
+    "home_team": "Benetton Treviso",
+    "away_team": "Edinburgh",
+    "scores": {
+      "margin": 47.8,
+      "momentum": 0.0,
+      "clutch": 19.1,
+      "scoring_output": 79.1,
+      "upset": 60.1,
+      "overall": 39.2
+    }
+  },
+  "604069": {
+    "match_id": "604069",
+    "date": "2026-10-31T17:30Z",
+    "competition": "URC",
+    "home_team": "Munster",
+    "away_team": "Sharks",
+    "scores": {
+      "margin": 78.3,
+      "momentum": 0.0,
+      "clutch": 31.3,
+      "scoring_output": 66.7,
+      "upset": 51.1,
+      "overall": 44.5
+    }
+  },
+  "604070": {
+    "match_id": "604070",
+    "date": "2026-10-31T17:30Z",
+    "competition": "URC",
+    "home_team": "Dragons",
+    "away_team": "Zebre",
+    "scores": {
+      "margin": 39.1,
+      "momentum": 0.0,
+      "clutch": 15.7,
+      "scoring_output": 100.0,
+      "upset": 29.3,
+      "overall": 36.1
+    }
+  },
+  "604071": {
+    "match_id": "604071",
+    "date": "2026-10-31T19:45Z",
+    "competition": "URC",
+    "home_team": "Ospreys",
+    "away_team": "Cardiff Blues",
+    "scores": {
+      "margin": 17.4,
+      "momentum": 0.0,
+      "clutch": 7.0,
+      "scoring_output": 100.0,
+      "upset": 59.6,
+      "overall": 34.2
+    }
+  },
+  "604072": {
+    "match_id": "604072",
+    "date": "2026-12-04T19:45Z",
+    "competition": "URC",
+    "home_team": "Ospreys",
+    "away_team": "Leinster",
+    "scores": {
+      "margin": 0.0,
+      "momentum": 0.0,
+      "clutch": 0.0,
+      "scoring_output": 100.0,
+      "upset": 23.6,
+      "overall": 23.5
+    }
+  },
+  "604073": {
+    "match_id": "604073",
+    "date": "2026-12-04T19:45Z",
+    "competition": "URC",
+    "home_team": "Edinburgh",
+    "away_team": "Dragons",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 70.0,
+      "scoring_output": 100.0,
+      "upset": 22.3,
+      "overall": 80.8
+    }
+  },
+  "604074": {
+    "match_id": "604074",
+    "date": "2026-12-05T12:30Z",
+    "competition": "URC",
+    "home_team": "Lions",
+    "away_team": "Bulls",
+    "scores": {
+      "margin": 91.3,
+      "momentum": 100.0,
+      "clutch": 66.5,
+      "scoring_output": 82.6,
+      "upset": 60.7,
+      "overall": 80.5
+    }
+  },
+  "604075": {
+    "match_id": "604075",
+    "date": "2026-12-05T15:00Z",
+    "competition": "URC",
+    "home_team": "Sharks",
+    "away_team": "Stormers",
+    "scores": {
+      "margin": 69.6,
+      "momentum": 0.0,
+      "clutch": 27.8,
+      "scoring_output": 95.2,
+      "upset": 44.0,
+      "overall": 46.5
+    }
+  },
+  "604076": {
+    "match_id": "604076",
+    "date": "2026-12-05T15:00Z",
+    "competition": "URC",
+    "home_team": "Cardiff Blues",
+    "away_team": "Ulster",
+    "scores": {
+      "margin": 87.0,
+      "momentum": 0.0,
+      "clutch": 34.8,
+      "scoring_output": 100.0,
+      "upset": 67.1,
+      "overall": 56.2
+    }
+  },
+  "604077": {
+    "match_id": "604077",
+    "date": "2026-12-05T17:15Z",
+    "competition": "URC",
+    "home_team": "Scarlets",
+    "away_team": "Connacht",
+    "scores": {
+      "margin": 87.0,
+      "momentum": 90.0,
+      "clutch": 34.8,
+      "scoring_output": 94.8,
+      "upset": 38.9,
+      "overall": 68.9
+    }
+  },
+  "604078": {
+    "match_id": "604078",
+    "date": "2026-12-05T19:45Z",
+    "competition": "URC",
+    "home_team": "Glasgow Warriors",
+    "away_team": "Benetton Treviso",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 50.0,
+      "clutch": 70.0,
+      "scoring_output": 85.0,
+      "upset": 17.0,
+      "overall": 67.1
+    }
+  },
+  "604079": {
+    "match_id": "604079",
+    "date": "2026-12-05T19:45Z",
+    "competition": "URC",
+    "home_team": "Zebre",
+    "away_team": "Munster",
+    "scores": {
+      "margin": 39.1,
+      "momentum": 0.0,
+      "clutch": 15.7,
+      "scoring_output": 100.0,
+      "upset": 23.2,
+      "overall": 35.2
+    }
+  },
+  "604080": {
+    "match_id": "604080",
+    "date": "2026-12-18T19:45Z",
+    "competition": "URC",
+    "home_team": "Ulster",
+    "away_team": "Ospreys",
+    "scores": {
+      "margin": 0.0,
+      "momentum": 75.0,
+      "clutch": 0.0,
+      "scoring_output": 100.0,
+      "upset": 31.5,
+      "overall": 39.7
+    }
+  },
+  "604081": {
+    "match_id": "604081",
+    "date": "2026-12-18T19:45Z",
+    "competition": "URC",
+    "home_team": "Munster",
+    "away_team": "Scarlets",
+    "scores": {
+      "margin": 87.0,
+      "momentum": 0.0,
+      "clutch": 34.8,
+      "scoring_output": 70.0,
+      "upset": 19.7,
+      "overall": 43.0
     }
   }
 }
