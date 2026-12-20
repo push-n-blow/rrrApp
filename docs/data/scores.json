@@ -3036,12 +3036,12 @@
     "home_team": "Stormers",
     "away_team": "Lions",
     "scores": {
-      "margin": 100.0,
+      "margin": 0.0,
       "momentum": 75.0,
-      "clutch": 40.0,
+      "clutch": 0.0,
       "scoring_output": 91.7,
       "upset": 34.0,
-      "overall": 68.4
+      "overall": 38.4
     }
   },
   "604084": {
