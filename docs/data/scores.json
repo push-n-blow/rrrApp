@@ -3103,5 +3103,35 @@
       "upset": 24.3,
       "overall": 84.9
     }
+  },
+  "604088": {
+    "match_id": "604088",
+    "date": "2026-12-26T15:00Z",
+    "competition": "URC",
+    "home_team": "Dragons",
+    "away_team": "Cardiff Blues",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 100.0,
+      "clutch": 70.0,
+      "scoring_output": 92.7,
+      "upset": 68.1,
+      "overall": 86.2
+    }
+  },
+  "604089": {
+    "match_id": "604089",
+    "date": "2026-12-26T17:30Z",
+    "competition": "URC",
+    "home_team": "Ospreys",
+    "away_team": "Scarlets",
+    "scores": {
+      "margin": 21.7,
+      "momentum": 50.0,
+      "clutch": 8.7,
+      "scoring_output": 95.4,
+      "upset": 29.0,
+      "overall": 39.9
+    }
   }
 }
