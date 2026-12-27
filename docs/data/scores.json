@@ -3133,5 +3133,65 @@
       "upset": 29.0,
       "overall": 39.9
     }
+  },
+  "604090": {
+    "match_id": "604090",
+    "date": "2026-12-27T13:30Z",
+    "competition": "URC",
+    "home_team": "Benetton Treviso",
+    "away_team": "Zebre",
+    "scores": {
+      "margin": 56.5,
+      "momentum": 75.0,
+      "clutch": 22.6,
+      "scoring_output": 93.3,
+      "upset": 17.9,
+      "overall": 53.3
+    }
+  },
+  "604091": {
+    "match_id": "604091",
+    "date": "2026-12-27T15:00Z",
+    "competition": "URC",
+    "home_team": "Edinburgh",
+    "away_team": "Glasgow Warriors",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 90.0,
+      "clutch": 70.0,
+      "scoring_output": 92.3,
+      "upset": 31.8,
+      "overall": 78.7
+    }
+  },
+  "604092": {
+    "match_id": "604092",
+    "date": "2026-12-27T17:30Z",
+    "competition": "URC",
+    "home_team": "Ulster",
+    "away_team": "Connacht",
+    "scores": {
+      "margin": 34.8,
+      "momentum": 50.0,
+      "clutch": 13.9,
+      "scoring_output": 87.0,
+      "upset": 52.1,
+      "overall": 45.6
+    }
+  },
+  "604093": {
+    "match_id": "604093",
+    "date": "2026-12-27T19:45Z",
+    "competition": "URC",
+    "home_team": "Munster",
+    "away_team": "Leinster",
+    "scores": {
+      "margin": 56.5,
+      "momentum": 0.0,
+      "clutch": 22.6,
+      "scoring_output": 90.3,
+      "upset": 67.4,
+      "overall": 45.1
+    }
   }
 }
