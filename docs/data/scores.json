@@ -3193,5 +3193,50 @@
       "upset": 67.4,
       "overall": 45.1
     }
+  },
+  "604094": {
+    "match_id": "604094",
+    "date": "2027-01-02T15:00Z",
+    "competition": "URC",
+    "home_team": "Sharks",
+    "away_team": "Lions",
+    "scores": {
+      "margin": 56.5,
+      "momentum": 100.0,
+      "clutch": 22.6,
+      "scoring_output": 100.0,
+      "upset": 42.1,
+      "overall": 63.3
+    }
+  },
+  "604095": {
+    "match_id": "604095",
+    "date": "2027-01-02T15:00Z",
+    "competition": "URC",
+    "home_team": "Zebre",
+    "away_team": "Glasgow Warriors",
+    "scores": {
+      "margin": 100.0,
+      "momentum": 0.0,
+      "clutch": 40.0,
+      "scoring_output": 88.0,
+      "upset": 11.5,
+      "overall": 49.3
+    }
+  },
+  "604096": {
+    "match_id": "604096",
+    "date": "2027-01-02T15:00Z",
+    "competition": "URC",
+    "home_team": "Scarlets",
+    "away_team": "Dragons",
+    "scores": {
+      "margin": 0.0,
+      "momentum": 0.0,
+      "clutch": 0.0,
+      "scoring_output": 100.0,
+      "upset": 30.0,
+      "overall": 24.5
+    }
   }
 }
